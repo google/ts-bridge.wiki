@@ -50,8 +50,7 @@ We recommend using [Cloud Shell](https://cloud.google.com/shell/) to run these c
    | --- | --- |
    | ERROR: StatsCollector: rpc error: code = PermissionDenied desc = The caller does not have permission | Ensure the authenticating user has at least the “Monitoring Editor” role |
 
-1. Configure metrics by getting auth links from datadog and copying over sli queries into metrics.yaml
-   * Get your [API and application keys](https://docs.datadoghq.com/api/?lang=go#overview) from DataDog
+1. Configure metrics by getting your [API and application keys](https://docs.datadoghq.com/api/?lang=go#overview) from datadog and copying over your sli queries into metrics.yaml
    * Your metrics.yaml.file should now look something like this:
    ```
    datadog_metrics:

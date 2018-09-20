@@ -68,7 +68,7 @@ We recommend using [Cloud Shell](https://cloud.google.com/shell/) to run these c
      - name: stackdriver
        project_id: "your-project-name"
    ```
-   * see https://github.com/google/ts-bridge for more configuration documentation
+   * see [the README](https://github.com/google/ts-bridge) for more configuration documentation
 1. Test metric ingestion via localhost/sync
    * `curl http://localhost:18080/sync`
 1. Verify that metrics are visible on status page

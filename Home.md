@@ -37,7 +37,7 @@ We recommend using [Cloud Shell](https://cloud.google.com/shell/) to run these c
    datadog_metrics:
    stackdriver_destinations:
      - name: stackdriver
-       project_id: "your-project-name"
+       project_id: "your_project_name"
    ```
 1. Turn on the status page (uncomment #ENABLE_STATUS_PAGE: "yes" in app.yaml)
 1. Launch a dev server
@@ -66,7 +66,7 @@ We recommend using [Cloud Shell](https://cloud.google.com/shell/) to run these c
        destination: stackdriver
    stackdriver_destinations:
      - name: stackdriver
-       project_id: "your-project-name"
+       project_id: "your_project_name"
    ```
    * see [the README](https://github.com/google/ts-bridge) for more configuration documentation
 1. Test metric ingestion via localhost/sync
